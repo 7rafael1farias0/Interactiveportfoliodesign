@@ -93,6 +93,10 @@ export default function App() {
               <h4 className="text-white/80 font-semibold mb-2 mt-4">DIO</h4>
               <CertItem title="GitHub Copilot - Código na prática" hours="12h" />
               <CertItem title="JavaScript Developer" hours="39h" />
+              <CertItem title="Cybersecurity Specialist" hours="22h" />
+
+              <h4 className="text-white/80 font-semibold mb-2">CISCO Networking Academy</h4>
+              <CertItem title="Introdução à Cibersegurança" hours="6h" />
             </div>
           </PortfolioCard>
 
