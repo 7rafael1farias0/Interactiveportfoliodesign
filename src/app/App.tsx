@@ -83,7 +83,7 @@ export default function App() {
             icon={<Award className="w-6 h-6 text-yellow-400" />}
             gradient="from-yellow-500/20 to-orange-500/20"
           >
-            <div className="space-y-3">
+            <div className="space-y-4">
               <h4 className="text-white/80 font-semibold mb-2">IFRS - Gestão</h4>
               <CertItem title="Gestão de Pessoas: Conceitos e Processos" hours="40h" />
               <CertItem title="Gerenciamento de Equipes" hours="20h" />
